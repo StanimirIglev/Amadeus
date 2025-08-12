@@ -1,0 +1,50 @@
+Class                          , a   , m   , sum_mu, LCOM5   , CBO, Notes
+InputProcessingStrategy        ,  0.0,  1.0,    0.0, 0.0     ,   0, 
+OutputProcessingStrategy       ,  0.0,  1.0,    0.0, 0.0     ,   0, 
+DefaultInputProcessingStrategy ,  0.0,  1.0,    0.0, 0.0     ,   1, 
+DefaultOutputProcessingStrategy,  0.0,  1.0,    0.0, 0.0     ,   1, 
+TrimInputProcessingStrategy    ,  0.0,  1.0,    0.0, 0.0     ,   1, 
+ResultsObserver                ,  0.0,  2.0,    0.0, 0.0     ,   0, 
+ConsoleResultsObserver         ,  0.0,  2.0,    0.0, 0.0     ,   1, 
+FileResultsObserver            ,  2.0,  2.0,    2.0, 1.0     ,   1, 
+AggregateResultsObserver       ,  7.0,  5.0,   26.0, 0.321429,   1, 
+TestDirector                   ,  7.0,  6.0,   11.0, 0.885714,  10, 
+TestBotFactory                 ,  0.0,  0.0,    0.0, 0.0     ,   9, 
+TestBotBuilder                 ,  0.0, 10.0,    0.0, 0.0     ,   9, 
+Outcome                        ,  0.0,  0.0,    0.0, 0.0     ,   0, Enum (excluded from metrics)
+ExecutionResult                ,  0.0,  0.0,    0.0,         ,   0, Dataclass (excluded from metrics)
+Execution                      ,  0.0,  0.0,    0.0,         ,   0, Dataclass (excluded from metrics)
+EvaluationOutcome              ,  0.0,  0.0,    0.0, 0.0     ,   0, Enum (excluded from metrics)
+ReturnCode                     ,  0.0,  0.0,    0.0, 0.0     ,   0, Enum (excluded from metrics)
+EvaluationResult               ,  0.0,  0.0,    0.0,         ,   0, Dataclass (excluded from metrics)
+ISLaSolverConfig               ,  0.0,  0.0,    0.0,         ,   0, Dataclass (excluded from metrics)
+Parser                         ,  0.0,  1.0,    0.0, 0.0     ,   0, 
+DifferentialTestManager        ,  0.0,  1.0,    0.0, 0.0     ,   1, 
+MetamorphicTestManager         ,  0.0,  1.0,    0.0, 0.0     ,   1, 
+TestManager                    ,  3.0,  5.0,    5.0, 0.833333,   1, 
+GeneralTestManager             ,  0.0,  1.0,    0.0, 0.0     ,   1, 
+MetamorphicTransformer         ,  3.0,  2.0,    2.0, 1.333333,   0, 
+LogLevel                       ,  0.0,  0.0,    0.0, 0.0     ,   0, Enum (excluded from metrics)
+CustomFormatter                ,  2.0,  1.0,    2.0, 0.0     ,   0, 
+SSWrapper                      ,  0.0,  4.0,    0.0, 0.0     ,   0, 
+Evaluator                      ,  2.0,  2.0,    1.0, 1.5     ,   1, 
+MetamorphicEvaluator           ,  2.0,  1.0,    1.0, 0.0     ,   1, 
+DifferentialEvaluator          ,  0.0,  1.0,    0.0, 0.0     ,   1, 
+IOEvaluator                    ,  2.0,  1.0,    1.0, 0.0     ,   1, 
+CrossOutputEvaluator           ,  3.0,  1.0,    0.0, 0.0     ,   1, 
+Runner                         ,  2.0,  1.0,    0.0, 0.0     ,   0, 
+PipeRunner                     ,  0.0,  1.0,    0.0, 0.0     ,   1, 
+ProcessRunner                  ,  0.0,  1.0,    0.0, 0.0     ,   1, 
+InteractiveRunner              ,  0.0,  1.0,    0.0, 0.0     ,   1, 
+FunctionRunner                 ,  2.0,  1.0,    2.0, 0.0     ,   1, 
+EchoPipeRunner                 ,  0.0,  1.0,    0.0, 0.0     ,   1, 
+MetamorphicFandangoGenerator   ,  7.0,  2.0,    0.0, 2.0     ,   1, 
+GeneratorBackend               ,  0.0,  1.0,    0.0, 0.0     ,   0, 
+GrammarFuzzerConfig            ,  0.0,  0.0,    0.0,         ,   0, Dataclass (excluded from metrics)
+GeneratorConfig                ,  0.0,  0.0,    0.0,         ,   0, Dataclass (excluded from metrics)
+GrammarBasedGenerator          ,  1.0,  1.0,    1.0, 0.0     ,   1, 
+ISLaSolverGenerator            ,  1.0,  1.0,    1.0, 0.0     ,   1, 
+MetamorphicTestCaseGenerator   , 15.0,  3.0,   12.0, 1.1     ,   1, 
+TestCaseGenerator              ,  2.0,  2.0,    2.0, 1.0     ,   1, 
+GrammarBasedTestCaseGenerator  ,  2.0,  1.0,    0.0, 0.0     ,   1, 
+SemanticTestCaseGenerator      ,  4.0,  1.0,    0.0, 0.0     ,   1, 

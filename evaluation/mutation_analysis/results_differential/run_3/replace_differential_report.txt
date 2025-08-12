@@ -1,0 +1,402 @@
+Differential Mutation Testing Report for replace
+==================================================
+
+Target Directory: targets/replace
+Nr. inputs per run (either per MR or total inputs): 10
+
+Analyzing FIRST-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='txd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='izbpdxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='qcxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='xxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='gxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='rxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='ayxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='wjxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='exd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='lxd')
+
+Mutant '10.py' (ID: 10)
+Mutant 10 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='tt')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='izbpdizbpd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='qcqc')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='xx')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='gg')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='rr')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='ayay')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='wjwj')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='ee')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='ll')
+
+Mutant '11.py' (ID: 11)
+Mutant 11 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+
+Mutant '12.py' (ID: 12)
+Mutant 12 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='')
+
+Mutant '13.py' (ID: 13)
+Mutant 13 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '14.py' (ID: 14)
+Mutant 14 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '15.py' (ID: 15)
+Mutant 15 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+
+Mutant '16.py' (ID: 16)
+Mutant 16 (Order: first-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='txd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='izbpdxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='qcxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='xxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='gxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='rxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='ayxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='wjxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='exd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='lxd')
+
+Summary for FIRST-ORDER mutants: 13/16 killed (81.25% kill rate)
+
+Analyzing SECOND-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: second-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: second-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: second-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: second-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: second-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: second-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: second-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: second-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: second-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='txd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='izbpdxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='qcxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='xxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='gxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='rxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='ayxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='wjxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='exd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='lxd')
+
+Summary for SECOND-ORDER mutants: 9/9 killed (100.00% kill rate)
+
+Analyzing THIRD-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: third-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdt')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdizbpd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdqc')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdx')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdg')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdr')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='sdhpday')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdwj')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='sdhpde')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdl')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: third-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: third-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: third-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='sdhpdaxd')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: third-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='tt')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='izbpdizbpd')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='qcqc')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='xx')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='gg')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='rr')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='ayay')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='wjwj')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='ee')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='ll')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: third-order) was **KILLED** by:
+  - Input 'sdhpdaxd hpdaxd t' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdt') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd izbpd' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdizbpd') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd qc' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdqc') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdx') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdg') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd r' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdr') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd ay' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sday') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd wj' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdwj') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd e' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sde') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'sdhpdaxd hpdaxd l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='sdl') vs Mutant(Outcome='Outcome.PASS', Output='')
+
+Summary for THIRD-ORDER mutants: 6/6 killed (100.00% kill rate)
+
+==================================================
+FINAL SUMMARY (for this run/target)
+==================================================
+Total mutants analyzed: 31
+Total mutants killed: 28
+Total mutants survived: 3
+Overall mutation score: 90.32%
+
+First-order mutants: 13/16 killed (81.25% kill rate)
+Second-order mutants: 9/9 killed (100.00% kill rate)
+Third-order mutants: 6/6 killed (100.00% kill rate)

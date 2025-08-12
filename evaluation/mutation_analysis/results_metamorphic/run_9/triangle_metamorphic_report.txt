@@ -1,0 +1,375 @@
+Metamorphic Mutation Testing Report for triangle
+==================================================
+
+Target Directory: targets/triangle
+Nr. inputs per run (either per MR or total inputs): 10
+Metamorphic Relations Applied: 2
+
+Analyzing FIRST-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 2 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 4 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: 3 3 1, Follow-up: 6 6 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 4 4 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 2, Follow-up: 4 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: 1 2 2, Follow-up: 2 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: 2 2 2, Follow-up: 4 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: 3 2 3, Follow-up: 6 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 2 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 4 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 4 2 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 2, Follow-up: 4 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: 1 2 2, Follow-up: 2 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: 2 2 2, Follow-up: 4 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: 3 2 3, Follow-up: 6 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: 4 2 3, Follow-up: 8 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '10.py' (ID: 10)
+Mutant 10 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '11.py' (ID: 11)
+Mutant 11 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '12.py' (ID: 12)
+Mutant 12 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '13.py' (ID: 13)
+Mutant 13 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '14.py' (ID: 14)
+Mutant 14 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '15.py' (ID: 15)
+Mutant 15 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '16.py' (ID: 16)
+Mutant 16 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '17.py' (ID: 17)
+Mutant 17 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '18.py' (ID: 18)
+Mutant 18 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '19.py' (ID: 19)
+Mutant 19 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '20.py' (ID: 20)
+Mutant 20 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '21.py' (ID: 21)
+Mutant 21 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '22.py' (ID: 22)
+Mutant 22 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '23.py' (ID: 23)
+Mutant 23 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '24.py' (ID: 24)
+Mutant 24 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Summary for FIRST-ORDER mutants: 19/24 killed (79.17% kill rate)
+
+Analyzing SECOND-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 2 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 4 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: 3 3 1, Follow-up: 6 6 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 4 4 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 2, Follow-up: 4 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: 1 2 2, Follow-up: 2 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: 2 2 2, Follow-up: 4 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: 3 2 3, Follow-up: 6 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 2 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 4 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 4 2 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 2, Follow-up: 4 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: 1 2 2, Follow-up: 2 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: 2 2 2, Follow-up: 4 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: 3 2 3, Follow-up: 6 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: 4 2 3, Follow-up: 8 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: second-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: second-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: second-order) was **KILLED** by:
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: second-order) was **KILLED** by:
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: second-order) was **KILLED** by:
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: second-order) was **KILLED** by:
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: second-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '10.py' (ID: 10)
+Mutant 10 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 2 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '11.py' (ID: 11)
+Mutant 11 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 2 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '12.py' (ID: 12)
+Mutant 12 (Order: second-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Summary for SECOND-ORDER mutants: 12/12 killed (100.00% kill rate)
+
+Analyzing THIRD-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: third-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 2 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 4 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 4 2 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: 3 3 1, Follow-up: 6 6 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 4 4 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 2, Follow-up: 4 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: 1 2 2, Follow-up: 2 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: 2 2 2, Follow-up: 4 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: 3 2 3, Follow-up: 6 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: 4 2 3, Follow-up: 8 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 1 1 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 1 1 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 2 3). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 1 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: 3 3 1, Follow-up: 3 3 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: third-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 2 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 4 2 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: 3 3 1, Follow-up: 6 6 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 4 4 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: 4 2 3, Follow-up: 8 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: third-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: third-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: third-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 2 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 4 2 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: third-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 2 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 4 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: 3 3 1, Follow-up: 6 6 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 4 4 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 2, Follow-up: 4 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: 1 2 2, Follow-up: 2 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: 2 2 2, Follow-up: 4 4 4). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: 3 2 3, Follow-up: 6 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: 4 2 3, Follow-up: 8 4 6). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: third-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: 1 1 1, Follow-up: 2 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: third-order) was **KILLED** by:
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 2 3 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: 2 2 3, Follow-up: 3 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: 2 1 2, Follow-up: 2 2 1). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: 2 2 1, Follow-up: 1 2 2). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Summary for THIRD-ORDER mutants: 8/8 killed (100.00% kill rate)
+
+==================================================
+FINAL SUMMARY (for this run/target)
+==================================================
+Total mutants analyzed: 44
+Total mutants killed: 39
+Total mutants survived: 5
+Overall mutation score: 88.64%
+
+First-order mutants: 19/24 killed (79.17% kill rate)
+Second-order mutants: 12/12 killed (100.00% kill rate)
+Third-order mutants: 8/8 killed (100.00% kill rate)

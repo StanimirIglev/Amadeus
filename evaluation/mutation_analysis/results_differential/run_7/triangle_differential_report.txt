@@ -1,0 +1,554 @@
+Differential Mutation Testing Report for triangle
+==================================================
+
+Target Directory: targets/triangle
+Nr. inputs per run (either per MR or total inputs): 10
+
+Analyzing FIRST-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.4330127018922193 3')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 5.916079783099616 14')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.4330127018922193 3')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.48746859276655 11')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 10.954451150103322 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 24.0 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 17')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.0 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 19')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 75.8946638440411 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1338.1748764642086 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1901.6308790088574 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 75.8946638440411 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 870.9029796710997 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 979.5999183340105 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 27.386127875258307 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 509.9019513592785 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1087.4033290366551 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1472.0434776187828 22')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.9364916731037085 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 2.461237962427101 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 6.614378277661476 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.9364916731037085 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.5322906474223771 17')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.8660254037844386 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 5.979130371550699 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.5285941398709244 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 4.449719092257398 22')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.9364916731037085 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1.9364916731037085 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 5.612486080160912 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.9364916731037085 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.5 17')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.8660254037844386 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 5.979130371550699 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.5 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 4.242640687119285 22')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.0889692936732156 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 4035.3467225469126 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1165.9711598351812 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.0889692936732156 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1528.5898650216577 17')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.5533409598501607 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.647857970358319 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 7149.823596157823 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1203.93479889901 22')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.9047375096555625 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 23.894298483110987 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 63.52902879786531 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.9047375096555625 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 32.72613634390714 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.9682458365518543 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 14.947825928876748 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 4.993746088859544 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 41.02438299353203 22')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.6454972243679028 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 6.3992187023104625 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 8.504200642707612 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.9364916731037085 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 7.984359711335656 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.1338934190276817 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.8660254037844386 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 5.979130371550699 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 8.986100377805714 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 7.416198487095663 22')
+
+Mutant '10.py' (ID: 10)
+Mutant 10 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 6.363961030678928 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 8.48528137423857 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.7320508075688772 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 7.968688725254614 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.0 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.7071067811865476 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 5.744562646538029 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 8.972179222463181 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 7.3484692283495345 22')
+
+Mutant '11.py' (ID: 11)
+Mutant 11 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.8359253812205275 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 240.25583785402637 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2450.872273771881 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.2950100320556757 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.9980440074402335 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2187.0 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.6580370064762462 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 3.1488515378667774 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.1196816244197754 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 706.4877918265821 22')
+
+Mutant '12.py' (ID: 12)
+Mutant 12 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.479019945774904 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 43.51939222921202 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 73.77118339839751 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.9047375096555625 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 22.93332727713098 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 9.9498743710662 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.9682458365518543 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 14.947825928876748 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 27.330157335807638 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 55.991070716677676 22')
+
+Mutant '13.py' (ID: 13)
+Mutant 13 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.9364916731037085 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 10.665364503850771 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 6.614378277661476 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.6454972243679028 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 7.984359711335656 17')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.8660254037844386 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.543557306504609 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 8.986100377805714 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 7.416198487095663 22')
+
+Mutant '14.py' (ID: 14)
+Mutant 14 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.7320508075688772 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 10.63014581273465 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 6.557438524302 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 17')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.0 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 8.94427190999916 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 7.416198487095663 22')
+
+Mutant '15.py' (ID: 15)
+Mutant 15 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.170173659660358 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 47.209782357502355 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 145187.35220529875 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.7029266564879364 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.3760881497364754 17')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.7825422900366437 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 3.8005526615207685 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.5207404693005224 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2119.4633754797464 22')
+
+Mutant '16.py' (ID: 16)
+Mutant 16 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.9047375096555625 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 57.68177788522126 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 63.52902879786531 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.479019945774904 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 22.93332727713098 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 32.72613634390714 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.9682458365518543 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 3.491060010942235 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 27.330157335807638 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 55.991070716677676 22')
+
+Mutant '17.py' (ID: 17)
+Mutant 17 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.9682458365518543 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 15.998046755776157 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 29.764702249476645 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.9682458365518543 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 3.992179855667828 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 7.937253933193772 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.4330127018922193 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 2.9895651857753496 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 4.493050188902857 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 22.24859546128699 22')
+
+Mutant '18.py' (ID: 18)
+Mutant 18 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.9682458365518543 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 15.998046755776157 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 29.764702249476645 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.9682458365518543 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 3.992179855667828 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 7.937253933193772 18')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 2.9895651857753496 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 4.493050188902857 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 22.24859546128699 22')
+
+Mutant '19.py' (ID: 19)
+Mutant 19 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.9682458365518543 5')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 29.764702249476645 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.9682458365518543 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 3.992179855667828 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 7.937253933193772 18')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 2.9895651857753496 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 4.493050188902857 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 22.24859546128699 22')
+
+Mutant '20.py' (ID: 20)
+Mutant 20 (Order: first-order) was **KILLED** by:
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 3.992179855667828 17')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.4330127018922193 3')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 4.493050188902857 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 22.24859546128699 22')
+
+Mutant '21.py' (ID: 21)
+Mutant 21 (Order: first-order) was **KILLED** by:
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.9682458365518543 5')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.4330127018922193 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 2.9895651857753496 13')
+
+Mutant '22.py' (ID: 22)
+Mutant 22 (Order: first-order) was **KILLED** by:
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 15.998046755776157 21')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.9682458365518543 5')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 2.9895651857753496 13')
+
+Mutant '23.py' (ID: 23)
+Mutant 23 (Order: first-order) was **KILLED** by:
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 15.998046755776157 21')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 3.992179855667828 17')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 4.493050188902857 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 22.24859546128699 22')
+
+Mutant '24.py' (ID: 24)
+Mutant 24 (Order: first-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.9682458365518543 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 15.998046755776157 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 29.764702249476645 25')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 7.937253933193772 18')
+
+Summary for FIRST-ORDER mutants: 24/24 killed (100.00% kill rate)
+
+Analyzing SECOND-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: second-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.4330127018922193 3')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 5.916079783099616 14')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: second-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.4330127018922193 3')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.48746859276655 11')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: second-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 10.954451150103322 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 24.0 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.0 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 17')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.0 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.0 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 19')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: second-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 75.8946638440411 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1338.1748764642086 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1901.6308790088574 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 75.8946638440411 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 870.9029796710997 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 979.5999183340105 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 27.386127875258307 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 509.9019513592785 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1087.4033290366551 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1472.0434776187828 22')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: second-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.9364916731037085 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 2.461237962427101 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 6.614378277661476 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.9364916731037085 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.5322906474223771 17')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.8660254037844386 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 5.979130371550699 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.5285941398709244 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 4.449719092257398 22')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: second-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1.9364916731037085 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1.9364916731037085 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 5.612486080160912 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1.9364916731037085 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.5 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 7.937253933193772 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.8660254037844386 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 5.979130371550699 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.5 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 4.242640687119285 22')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: second-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1.0889692936732156 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 4035.3467225469126 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1165.9711598351812 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1.0889692936732156 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1528.5898650216577 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 7.937253933193772 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.5533409598501607 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 2.647857970358319 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 7149.823596157823 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1203.93479889901 22')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: second-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 2.9047375096555625 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 23.894298483110987 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 63.52902879786531 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 2.9047375096555625 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 4.493050188902857 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 32.72613634390714 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 14.947825928876748 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 4.993746088859544 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 41.02438299353203 22')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: second-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.9364916731037085 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 23.072711154088502 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 18.151151085104374 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.958039891549808 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 45.86665455426196 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 4.675162334843877 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 1.9364916731037085 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 6.98212002188447 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 54.660314671615275 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 18.663690238892556 22')
+
+Mutant '10.py' (ID: 10)
+Mutant 10 (Order: second-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 11.844666116572432 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 512.0 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.6817928305074292 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 3.3569968229929326 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.0 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 1.0 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 138.01171051719484 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 3.5621029660089163 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 76.36753236814714 22')
+
+Mutant '11.py' (ID: 11)
+Mutant 11 (Order: second-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.4142135623730951 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 160.1686611044745 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 544.6374941187946 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 3.872983346207417 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2187.0 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 1.0 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.0 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 4.123105625617661 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 235.49522288148438 22')
+
+Mutant '12.py' (ID: 12)
+Mutant 12 (Order: second-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.958039891549808 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 29.012928152808016 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 16.393596310755 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.9364916731037085 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 45.86665455426196 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 9.9498743710662 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 1.9364916731037085 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.717786532523045 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 54.660314671615275 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 18.663690238892556 22')
+
+Summary for SECOND-ORDER mutants: 12/12 killed (100.00% kill rate)
+
+Analyzing THIRD-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: third-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 2.165063509461097 -1')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 123.85147354795582 -13')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 97.42785792574935 -9')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2.165063509461097 -1')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 123.75757552570266 -15')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 15.588457268119896 -2')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 1.299038105676658 -1')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 5.629165124598851 -1')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 157.2567566116 -17')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 96.41058033224361 -10')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: third-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.8257418583505538 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 6.0 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.0 17')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.0 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 4.449719092257398 22')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: third-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 8.48528137423857 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 33.49626844888845 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 41.49698784249286 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 8.48528137423857 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 26.0 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 30.854497241083024 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 5.0 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 22.360679774997898 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 29.0 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 36.0 22')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: third-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 6.8060580854575985 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 49049891.621727884 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 694972968003.2618 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 6.8060580854575985 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 12993.013852684091 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 341672755.56834495 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.8300114397752412 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 199698.5106569886 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 67923.32416349932 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 2132843936.2723293 22')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: third-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.4225771273642583 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 2.3523995799574067 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 3.4312178324836053 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.6454972243679028 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 1.3898986228564232 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.9045340337332909 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.3872983346207417 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 1.1958260743101399 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 1.477305801935548 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 2.946898458772509 22')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: third-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.0 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 4.242640687119285 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1.8856180831641267 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1.1547005383792515 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 15.937377450509228 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1.0 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 1.4142135623730951 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1.044465935734187 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 17.944358444926362 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 2.449489742783178 22')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: third-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 1.4142135623730951 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 160.1686611044745 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 544.6374941187946 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.0 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 3.872983346207417 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 2187.0 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 1.0 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 0.0 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 4.123105625617661 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Scalene 235.49522288148438 22')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: third-order) was **KILLED** by:
+  - Input '2 1 2' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 4.113891772243446 5')
+  - Input '4 8 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Scalene 15.998046755776157 21') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 5.786500270382789e+21 21')
+  - Input '8 9 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 29.764702249476645 25') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 3.2768257980461656e+23 25')
+  - Input '2 2 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 0.9682458365518543 5') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 0.4393291603049602 5')
+  - Input '1 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 3.992179855667828 17') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 2532002300292.3857 17')
+  - Input '8 2 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 7.937253933193772 18') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 1969675442973150.2 18')
+  - Input '1 1 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Equilateral 0.4330127018922193 3') vs Mutant(Outcome='Outcome.PASS', Output='Isosceles 0.29345335876374135 3')
+  - Input '6 6 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 2.9895651857753496 13') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 6.175898074971249 13')
+  - Input '1 9 9' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 4.493050188902857 19') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 718688924104882.5 19')
+  - Input '6 8 8' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Isosceles 22.24859546128699 22') vs Mutant(Outcome='Outcome.PASS', Output='Equilateral 1.1643873270784671e+21 22')
+
+Summary for THIRD-ORDER mutants: 8/8 killed (100.00% kill rate)
+
+==================================================
+FINAL SUMMARY (for this run/target)
+==================================================
+Total mutants analyzed: 44
+Total mutants killed: 44
+Total mutants survived: 0
+Overall mutation score: 100.00%
+
+First-order mutants: 24/24 killed (100.00% kill rate)
+Second-order mutants: 12/12 killed (100.00% kill rate)
+Third-order mutants: 8/8 killed (100.00% kill rate)

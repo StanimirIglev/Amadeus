@@ -1,0 +1,101 @@
+[build-system]
+requires = ["setuptools >= 61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amadeus"
+version = "0.1.1"
+description = "Automated Metamorphic and Differential tEsting with User-defined Semantic constraints."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Stanimir Iglev", email = "stanimir.iglev@cispa.de" }]
+maintainers = [{ name = "Stanimir Iglev", email = "stanimir.iglev@cispa.de" }]
+license = { file = "LICENSE" }
+keywords = [
+    "framework",
+    "testing",
+    "metamorphic",
+    "differential",
+    "grammars",
+    "semantic constraints",
+]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Testing",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "isla-solver @ git+https://github.com/StanimirIglev/isla.git",
+    "syntax-symphony==0.1.0",
+    "exrex==0.12.0",
+    "setuptools>=80.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.4",
+    "pytest-cov>=6.1.1",
+    "ruff>=0.11.10",
+    "mypy>=1.15.0",
+    "pytest-mypy>=0.10.3",
+    "types-setuptools>=80.9.0",
+]
+
+experiments = ["faker==37.5.3"]
+
+
+# [project.urls]
+# Homepage = "https://example.com"
+# Documentation = "https://readthedocs.org"
+# Repository = "https://github.com/me/spam.git"
+# Changelog = "https://github.com/me/spam/blob/master/CHANGELOG.md"
+
+[project.scripts]
+amadeus = "amadeus.cli:main"
+
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "--cov=src --cov-report=html" # TODO (Add later): --cov-report=term
+
+
+[tool.coverage.run]
+source = ["src"]
+branch = true
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "if self\\.debug",
+    "if __name__ == .__main__.:",
+    "if TYPE_CHECKING:",
+]
+omit = ["*/__init__.py", "tests/*", "*/tests/*"]
+# fail_under = 75
+
+[tool.coverage.html]
+directory = "htmlcov"
+
+[tool.ruff]
+lint.select = ["ALL"]
+ignore = [
+    "D100",
+    "D413",
+    "T201",
+    "AIR",
+    "TRY003",
+    "EM",
+    "PLR0913",
+    "S101",
+    "S311",
+    "FBT001",
+    "PGH003",
+]
+exclude = ["evaluation/mutation_testing/targets"]
+
+[tool.ruff.per-file-ignores] # https://github.com/astral-sh/ruff/issues/8690 & https://github.com/astral-sh/ruff/issues/6474
+"[!s][!r][!c]*/**" = ["INP001"]

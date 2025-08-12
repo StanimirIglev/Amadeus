@@ -1,0 +1,402 @@
+Differential Mutation Testing Report for replace
+==================================================
+
+Target Directory: targets/replace
+Nr. inputs per run (either per MR or total inputs): 10
+
+Analyzing FIRST-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '10.py' (ID: 10)
+Mutant 10 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='nn')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='sqtpsqtp')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='gg')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='ww')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cc')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='aa')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='ukiuki')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='ll')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='oo')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='dxvzmrdxvzmr')
+
+Mutant '11.py' (ID: 11)
+Mutant 11 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '12.py' (ID: 12)
+Mutant 12 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='')
+
+Mutant '13.py' (ID: 13)
+Mutant 13 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '14.py' (ID: 14)
+Mutant 14 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '15.py' (ID: 15)
+Mutant 15 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '16.py' (ID: 16)
+Mutant 16 (Order: first-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Summary for FIRST-ORDER mutants: 13/16 killed (81.25% kill rate)
+
+Analyzing SECOND-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: second-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: second-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: second-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: second-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: second-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: second-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: second-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: second-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: second-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Summary for SECOND-ORDER mutants: 9/9 killed (100.00% kill rate)
+
+Analyzing THIRD-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: third-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='npxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='sqtppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='gpxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='wpxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cpxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='apxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='ukipxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='lpxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='opxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='dxvzmrpxv')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: third-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: third-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: third-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='cphppxv')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: third-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='nn')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='sqtpsqtp')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='gg')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='ww')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='cc')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='aa')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='ukiuki')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='ll')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='oo')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='dxvzmrdxvzmr')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: third-order) was **KILLED** by:
+  - Input 'cphppxv hppx n' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpnv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx sqtp' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpsqtpv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx g' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpgv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx w' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpwv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx c' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpcv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx a' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpav') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx uki' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpukiv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx l' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cplv') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx o' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpov') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'cphppxv hppx dxvzmr' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='cpdxvzmrv') vs Mutant(Outcome='Outcome.PASS', Output='')
+
+Summary for THIRD-ORDER mutants: 6/6 killed (100.00% kill rate)
+
+==================================================
+FINAL SUMMARY (for this run/target)
+==================================================
+Total mutants analyzed: 31
+Total mutants killed: 28
+Total mutants survived: 3
+Overall mutation score: 90.32%
+
+First-order mutants: 13/16 killed (81.25% kill rate)
+Second-order mutants: 9/9 killed (100.00% kill rate)
+Third-order mutants: 6/6 killed (100.00% kill rate)

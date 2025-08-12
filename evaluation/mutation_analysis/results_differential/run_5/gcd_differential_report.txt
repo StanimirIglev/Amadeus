@@ -1,0 +1,371 @@
+Differential Mutation Testing Report for gcd
+==================================================
+
+Target Directory: targets/gcd
+Nr. inputs per run (either per MR or total inputs): 10
+
+Analyzing FIRST-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: first-order) was **KILLED** by:
+  - Input '68312 9472028' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='-1') vs Mutant(Outcome='Outcome.PASS', Output='1')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: first-order) was **KILLED** by:
+  - Input '68312 9472028' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='-1') vs Mutant(Outcome='Outcome.PASS', Output='1')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 3' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='3') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='6')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='135')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='6')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='7')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5509')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='206')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='7')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='97')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='2')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='80')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='3')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='97')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='2')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='80')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='3')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '10.py' (ID: 10)
+Mutant 10 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '11.py' (ID: 11)
+Mutant 11 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 3' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='3') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+
+Mutant '12.py' (ID: 12)
+Mutant 12 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '13.py' (ID: 13)
+Mutant 13 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 3' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='3') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+
+Mutant '14.py' (ID: 14)
+Mutant 14 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '15.py' (ID: 15)
+Mutant 15 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='6')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='135')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='6')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='7')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5509')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='206')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='7')
+
+Mutant '16.py' (ID: 16)
+Mutant 16 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='97')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='2')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='80')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='3')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+
+Mutant '17.py' (ID: 17)
+Mutant 17 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='97')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='2')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='80')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='3')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+
+Mutant '18.py' (ID: 18)
+Mutant 18 (Order: first-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '19.py' (ID: 19)
+Mutant 19 (Order: first-order) **SURVIVED** all tests.
+
+Summary for FIRST-ORDER mutants: 15/19 killed (78.95% kill rate)
+
+Analyzing SECOND-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: second-order) was **KILLED** by:
+  - Input '68312 9472028' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='-1') vs Mutant(Outcome='Outcome.PASS', Output='1')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: second-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '68312 9472028' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='-1') vs Mutant(Outcome='Outcome.PASS', Output='1')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: second-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='97')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='2')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='80')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='3')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: second-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='97')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='2')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='80')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='3')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: second-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 3' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='3') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '68312 9472028' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='-1') vs Mutant(Outcome='Outcome.PASS', Output='9472028')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: second-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='6')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='135')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='6')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='7')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5509')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='206')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='7')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: second-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 3' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='3') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: second-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='97')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='2')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='80')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='3')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: second-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 3' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='3') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+
+Mutant '10.py' (ID: 10)
+Mutant 10 (Order: second-order) **SURVIVED** all tests.
+
+Summary for SECOND-ORDER mutants: 9/10 killed (90.00% kill rate)
+
+Analyzing THIRD-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: third-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '68312 9472028' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='-1') vs Mutant(Outcome='Outcome.PASS', Output='1')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: third-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '68312 9472028' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='-1') vs Mutant(Outcome='Outcome.PASS', Output='1')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: third-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 3' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='3') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '68312 9472028' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='-1') vs Mutant(Outcome='Outcome.PASS', Output='9472028')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: third-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='6')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='135')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='6')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='7')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5509')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='206')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='7')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: third-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='97')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='2')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='4')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='80')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='3')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='5')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: third-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 3' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='3') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: third-order) was **KILLED** by:
+  - Input '5 06' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '97 135' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 6' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='2') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '2 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '4 1' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '80 5509' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 3' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='3') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '3 0206' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+  - Input '05 7' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='1') vs Mutant(Outcome='Outcome.PASS', Output='-1')
+
+Summary for THIRD-ORDER mutants: 7/7 killed (100.00% kill rate)
+
+==================================================
+FINAL SUMMARY (for this run/target)
+==================================================
+Total mutants analyzed: 36
+Total mutants killed: 31
+Total mutants survived: 5
+Overall mutation score: 86.11%
+
+First-order mutants: 15/19 killed (78.95% kill rate)
+Second-order mutants: 9/10 killed (90.00% kill rate)
+Third-order mutants: 7/7 killed (100.00% kill rate)

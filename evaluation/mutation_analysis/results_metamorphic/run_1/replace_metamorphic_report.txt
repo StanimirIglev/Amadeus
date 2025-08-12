@@ -1,0 +1,762 @@
+Metamorphic Mutation Testing Report for replace
+==================================================
+
+Target Directory: targets/replace
+Nr. inputs per run (either per MR or total inputs): 10
+Metamorphic Relations Applied: 4
+
+Analyzing FIRST-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 0: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ac). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 1: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ch). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 2: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp pb). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 3: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp dp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 4: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp q). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 5: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 6: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp r). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 7: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp f). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 8: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 9: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp a). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 0: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ac). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 1: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ch). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 2: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp pb). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 3: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp dp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 4: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp q). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 5: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 6: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp r). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 7: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp f). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 8: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 9: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp a). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 1: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 2: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 3: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 4: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 5: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 6: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 8: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 0: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ac). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 1: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ch). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 2: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp pb). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 3: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp dp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 4: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp q). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 5: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 6: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp r). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 7: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp f). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 8: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 9: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp a). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '10.py' (ID: 10)
+Mutant 10 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '11.py' (ID: 11)
+Mutant 11 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '12.py' (ID: 12)
+Mutant 12 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 1: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 2: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 3: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 4: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 5: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 6: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 8: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 0: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ac). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 1: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ch). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 2: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp pb). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 3: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp dp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 4: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp q). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 5: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 6: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp r). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 7: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp f). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 8: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 9: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp a). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '13.py' (ID: 13)
+Mutant 13 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 0: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ac). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 1: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ch). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 2: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp pb). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 3: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp dp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 4: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp q). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 5: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 6: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp r). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 7: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp f). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 8: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 9: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp a). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '14.py' (ID: 14)
+Mutant 14 (Order: first-order) was **KILLED** by:
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '15.py' (ID: 15)
+Mutant 15 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '16.py' (ID: 16)
+Mutant 16 (Order: first-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Summary for FIRST-ORDER mutants: 15/16 killed (93.75% kill rate)
+
+Analyzing SECOND-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 0: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ac). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 1: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ch). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 2: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp pb). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 3: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp dp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 4: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp q). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 5: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 6: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp r). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 7: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp f). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 8: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 9: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp a). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 0: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ac). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 1: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ch). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 2: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp pb). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 3: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp dp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 4: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp q). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 5: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 6: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp r). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 7: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp f). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 8: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 9: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp a). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 1: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 2: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 3: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 4: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 5: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 6: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 8: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 0: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ac). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 1: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ch). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 2: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp pb). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 3: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp dp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 4: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp q). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 5: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 6: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp r). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 7: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp f). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 8: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 9: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp a). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: second-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Summary for SECOND-ORDER mutants: 9/9 killed (100.00% kill rate)
+
+Analyzing THIRD-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: third-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: third-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 0: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ac). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 1: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ch). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 2: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp pb). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 3: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp dp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 4: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp q). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 5: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 6: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp r). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 7: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp f). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 8: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 9: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp a). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: third-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: third-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: third-order) was **KILLED** by:
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: third-order) was **KILLED** by:
+  - MR-1, Test Case Index 0: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppdp ppdp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 1: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkhaad haad tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 2: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppxp ppxp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 3: Discrepancy. Pair: (Source: ddkkppxg kppxg tr, Follow-up: ddkppph ppph tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 4: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkahhb ahhb tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 5: Discrepancy. Pair: (Source: ddkkppxg kppxg m, Follow-up: ddkppad ppad m). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 6: Discrepancy. Pair: (Source: ddkhaad haad tr, Follow-up: ddkpsdd psdd tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 7: Discrepancy. Pair: (Source: ddkkppxg kppxg as, Follow-up: ddkchph chph as). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 8: Discrepancy. Pair: (Source: ddkkppxg kppxg j, Follow-up: ddkpphk pphk j). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-1, Test Case Index 9: Discrepancy. Pair: (Source: ddkppdp ppdp tr, Follow-up: ddkkphp kphp tr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 0: Discrepancy. Pair: (Source: hpppstcp ppp zx, Follow-up: hpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 1: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 2: Discrepancy. Pair: (Source: hpppstcp ppp b, Follow-up: hpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 3: Discrepancy. Pair: (Source: hpppstcp ppp dgi, Follow-up: hpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 4: Discrepancy. Pair: (Source: hpppstcphpppstcphpppstcphpppstcp ppp zx, Follow-up: hpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcphpppstcp ppp zx). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 5: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp b, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp b). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 6: Discrepancy. Pair: (Source: hpppstcphpppstcp ppp dgi, Follow-up: hpppstcphpppstcphpppstcphpppstcp ppp dgi). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 7: Discrepancy. Pair: (Source: hpppstcp ppp nh, Follow-up: hpppstcphpppstcp ppp nh). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 8: Discrepancy. Pair: (Source: hpppstcp ppp tmp, Follow-up: hpppstcphpppstcp ppp tmp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-2, Test Case Index 9: Discrepancy. Pair: (Source: hpppstcp ppp osra, Follow-up: hpppstcphpppstcp ppp osra). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 0: Discrepancy. Pair: (Source: hprhcdch hpr nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 1: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 2: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 3: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 4: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 5: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 6: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 7: Discrepancy. Pair: (Source: hprhcdch hpr fbdzcmjr, Follow-up: fbdzcmjrhcdch fbdzcmjr fbdzcmjr). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 8: Discrepancy. Pair: (Source: nakhcdch nak nak, Follow-up: nakhcdch nak nak). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-3, Test Case Index 9: Discrepancy. Pair: (Source: hprhcdch hpr lyg, Follow-up: lyghcdch lyg lyg). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 0: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ac). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 1: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp ch). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 2: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp pb). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 3: Discrepancy. Pair: (Source: pppdcpct ppp za, Follow-up: pppdcpct ppp dp). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 4: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp q). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 5: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 6: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp r). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 7: Discrepancy. Pair: (Source: pppdcpct ppp m, Follow-up: pppdcpct ppp f). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 8: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp x). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+  - MR-4, Test Case Index 9: Discrepancy. Pair: (Source: pppdcpct ppp h, Follow-up: pppdcpct ppp a). Original Outcome: EvaluationOutcome.PASS, Mutant Outcome: EvaluationOutcome.FAIL.
+
+Summary for THIRD-ORDER mutants: 6/6 killed (100.00% kill rate)
+
+==================================================
+FINAL SUMMARY (for this run/target)
+==================================================
+Total mutants analyzed: 31
+Total mutants killed: 30
+Total mutants survived: 1
+Overall mutation score: 96.77%
+
+First-order mutants: 15/16 killed (93.75% kill rate)
+Second-order mutants: 9/9 killed (100.00% kill rate)
+Third-order mutants: 6/6 killed (100.00% kill rate)

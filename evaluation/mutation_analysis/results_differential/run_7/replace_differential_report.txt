@@ -1,0 +1,402 @@
+Differential Mutation Testing Report for replace
+==================================================
+
+Target Directory: targets/replace
+Nr. inputs per run (either per MR or total inputs): 10
+
+Analyzing FIRST-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppowkec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppclpqukec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppbekec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppmkec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppjhnrvkec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pptikec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppysakec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppdgkkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppxkec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppfkec')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppowec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppclpquec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppbeec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppmec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppjhnrvec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppptiec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppysaec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppdgkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppxec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppfec')
+
+Mutant '10.py' (ID: 10)
+Mutant 10 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='powowow')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pclpquclpquclpqu')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pbebebe')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pmmm')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pjhnrvjhnrvjhnrv')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='ptititi')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pysaysaysa')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pdgkdgkdgk')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pxxx')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pfff')
+
+Mutant '11.py' (ID: 11)
+Mutant 11 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+
+Mutant '12.py' (ID: 12)
+Mutant 12 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+
+Mutant '13.py' (ID: 13)
+Mutant 13 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '14.py' (ID: 14)
+Mutant 14 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+
+Mutant '15.py' (ID: 15)
+Mutant 15 (Order: first-order) **SURVIVED** all tests.
+
+Mutant '16.py' (ID: 16)
+Mutant 16 (Order: first-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppowec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppclpquec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppbeec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppmec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppjhnrvec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppptiec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppysaec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppdgkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppxec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppfec')
+
+Summary for FIRST-ORDER mutants: 13/16 killed (81.25% kill rate)
+
+Analyzing SECOND-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: second-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: second-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppowkec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppclpqukec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppbekec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppmkec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppjhnrvkec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pptikec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppysakec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppdgkkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppxkec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppfkec')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: second-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: second-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.TIMEOUT', Output='None')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: second-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: second-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: second-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: second-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: second-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppowec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppclpquec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppbeec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppmec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppjhnrvec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='ppptiec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppysaec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppdgkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppxec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppfec')
+
+Summary for SECOND-ORDER mutants: 9/9 killed (100.00% kill rate)
+
+Analyzing THIRD-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: third-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhow')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhclpqu')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhbe')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhm')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhjhnrv')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhti')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhysa')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhdgk')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhx')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhf')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: third-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: third-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: third-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='pppkhkec')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: third-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='owowow')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='clpquclpquclpqu')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='bebebe')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='mmm')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='jhnrvjhnrvjhnrv')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='tititi')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='ysaysaysa')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='dgkdgkdgk')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='xxx')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='fff')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: third-order) was **KILLED** by:
+  - Input 'pppkhkec ppp ow' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='owkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp clpqu' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='clpqukhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp be' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='bekhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp m' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='mkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp jhnrv' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='jhnrvkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp ti' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='tikhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp ysa' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='ysakhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp dgk' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='dgkkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp x' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='xkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+  - Input 'pppkhkec ppp f' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='fkhkec') vs Mutant(Outcome='Outcome.PASS', Output='')
+
+Summary for THIRD-ORDER mutants: 6/6 killed (100.00% kill rate)
+
+==================================================
+FINAL SUMMARY (for this run/target)
+==================================================
+Total mutants analyzed: 31
+Total mutants killed: 28
+Total mutants survived: 3
+Overall mutation score: 90.32%
+
+First-order mutants: 13/16 killed (81.25% kill rate)
+Second-order mutants: 9/9 killed (100.00% kill rate)
+Third-order mutants: 6/6 killed (100.00% kill rate)

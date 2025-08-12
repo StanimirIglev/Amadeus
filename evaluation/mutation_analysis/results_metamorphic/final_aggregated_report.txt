@@ -1,0 +1,81 @@
+FINAL AGGREGATED REPORT
+==================================================
+
+Sum of per-target average total mutants (across runs): 272.00
+Sum of per-target average killed mutants (across runs): 241.40
+Overall mutation score (based on summed per-target averages): 88.75%
+
+Per-Target Detailed Statistics (numeric stats are averages per run):
+--------------------------------------------------
+Target `string_search`:
+  - Avg Total Mutants: 52.00
+  - Avg Mutants Killed: 41.40
+  - Avg Kill Rate: 79.62%
+  - Avg Runtime: 1619.53s
+  - Mutants Killed (across any run):
+    - First-order: 2, 3, 4, 5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 19, 21, 22, 23, 24, 25, 26, 27
+    - Second-order: 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14
+    - Third-order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+  - Survivors (never killed in any run):
+    - First-order: 1, 6, 9, 18, 20, 28
+    - Second-order: 1, 9
+
+Target `day_of_week`:
+  - Avg Total Mutants: 50.00
+  - Avg Mutants Killed: 47.60
+  - Avg Kill Rate: 95.20%
+  - Avg Runtime: 7.61s
+  - Mutants Killed (across any run):
+    - First-order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27
+    - Second-order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
+    - Third-order: 1, 2, 3, 4, 5, 6, 7, 8, 9
+  - Survivors (never killed in any run): None
+
+Target `heap_sort`:
+  - Avg Total Mutants: 59.00
+  - Avg Mutants Killed: 55.00
+  - Avg Kill Rate: 93.22%
+  - Avg Runtime: 9.99s
+  - Mutants Killed (across any run):
+    - First-order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 32
+    - Second-order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16
+    - Third-order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
+  - Survivors (never killed in any run):
+    - First-order: 13, 14, 27, 31
+
+Target `triangle`:
+  - Avg Total Mutants: 44.00
+  - Avg Mutants Killed: 38.80
+  - Avg Kill Rate: 88.18%
+  - Avg Runtime: 19.96s
+  - Mutants Killed (across any run):
+    - First-order: 1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 20, 21, 22, 23, 24
+    - Second-order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12
+    - Third-order: 1, 2, 3, 4, 5, 6, 7, 8
+  - Survivors (never killed in any run):
+    - First-order: 3, 4, 17, 18, 19
+
+Target `gcd`:
+  - Avg Total Mutants: 36.00
+  - Avg Mutants Killed: 29.20
+  - Avg Kill Rate: 81.11%
+  - Avg Runtime: 10.20s
+  - Mutants Killed (across any run):
+    - First-order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 16, 17, 18
+    - Second-order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+    - Third-order: 1, 2, 3, 4, 5, 6, 7
+  - Survivors (never killed in any run):
+    - First-order: 12, 14, 19
+
+Target `replace`:
+  - Avg Total Mutants: 31.00
+  - Avg Mutants Killed: 29.40
+  - Avg Kill Rate: 94.84%
+  - Avg Runtime: 351.13s
+  - Mutants Killed (across any run):
+    - First-order: 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16
+    - Second-order: 1, 2, 3, 4, 5, 6, 7, 8, 9
+    - Third-order: 1, 2, 3, 4, 5, 6
+  - Survivors (never killed in any run):
+    - First-order: 5
+

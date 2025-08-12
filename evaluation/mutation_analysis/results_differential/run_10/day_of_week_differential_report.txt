@@ -1,0 +1,614 @@
+Differential Mutation Testing Report for day_of_week
+==================================================
+
+Target Directory: targets/day_of_week
+Nr. inputs per run (either per MR or total inputs): 10
+
+Analyzing FIRST-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+
+Mutant '10.py' (ID: 10)
+Mutant 10 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+
+Mutant '11.py' (ID: 11)
+Mutant 11 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '12.py' (ID: 12)
+Mutant 12 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+
+Mutant '13.py' (ID: 13)
+Mutant 13 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+
+Mutant '14.py' (ID: 14)
+Mutant 14 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '15.py' (ID: 15)
+Mutant 15 (Order: first-order) was **KILLED** by:
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+
+Mutant '16.py' (ID: 16)
+Mutant 16 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+
+Mutant '17.py' (ID: 17)
+Mutant 17 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+
+Mutant '18.py' (ID: 18)
+Mutant 18 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+
+Mutant '19.py' (ID: 19)
+Mutant 19 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '20.py' (ID: 20)
+Mutant 20 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+
+Mutant '21.py' (ID: 21)
+Mutant 21 (Order: first-order) was **KILLED** by:
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+
+Mutant '22.py' (ID: 22)
+Mutant 22 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '23.py' (ID: 23)
+Mutant 23 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+
+Mutant '24.py' (ID: 24)
+Mutant 24 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+
+Mutant '25.py' (ID: 25)
+Mutant 25 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+
+Mutant '26.py' (ID: 26)
+Mutant 26 (Order: first-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+
+Mutant '27.py' (ID: 27)
+Mutant 27 (Order: first-order) **SURVIVED** all tests.
+
+Summary for FIRST-ORDER mutants: 26/27 killed (96.30% kill rate)
+
+Analyzing SECOND-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '10.py' (ID: 10)
+Mutant 10 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+
+Mutant '11.py' (ID: 11)
+Mutant 11 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '12.py' (ID: 12)
+Mutant 12 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+
+Mutant '13.py' (ID: 13)
+Mutant 13 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+
+Mutant '14.py' (ID: 14)
+Mutant 14 (Order: second-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Summary for SECOND-ORDER mutants: 14/14 killed (100.00% kill rate)
+
+Analyzing THIRD-ORDER mutants:
+--------------------------------------------------
+Mutant '1.py' (ID: 1)
+Mutant 1 (Order: third-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '2.py' (ID: 2)
+Mutant 2 (Order: third-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '3.py' (ID: 3)
+Mutant 3 (Order: third-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '4.py' (ID: 4)
+Mutant 4 (Order: third-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '5.py' (ID: 5)
+Mutant 5 (Order: third-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+
+Mutant '6.py' (ID: 6)
+Mutant 6 (Order: third-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '7.py' (ID: 7)
+Mutant 7 (Order: third-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Mutant '8.py' (ID: 8)
+Mutant 8 (Order: third-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Saturday')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.PASS', Output='Thursday')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.PASS', Output='Friday')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Tuesday')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.PASS', Output='Monday')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.PASS', Output='Wednesday')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.PASS', Output='Sunday')
+
+Mutant '9.py' (ID: 9)
+Mutant 9 (Order: third-order) was **KILLED** by:
+  - Input '01 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Saturday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Sunday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 8000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Tuesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 01 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 10 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Wednesday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '01 08 9000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Friday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+  - Input '20 01 4000' -> Discrepancy: Orig(Outcome='Outcome.PASS', Output='Thursday') vs Mutant(Outcome='Outcome.FAIL', Output='None')
+
+Summary for THIRD-ORDER mutants: 9/9 killed (100.00% kill rate)
+
+==================================================
+FINAL SUMMARY (for this run/target)
+==================================================
+Total mutants analyzed: 50
+Total mutants killed: 49
+Total mutants survived: 1
+Overall mutation score: 98.00%
+
+First-order mutants: 26/27 killed (96.30% kill rate)
+Second-order mutants: 14/14 killed (100.00% kill rate)
+Third-order mutants: 9/9 killed (100.00% kill rate)

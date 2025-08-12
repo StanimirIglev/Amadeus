@@ -1,0 +1,39 @@
+
+Summary for ../../src/amadeus:
+  Avg a      : 1.7692
+  Avg m      : 1.8462
+  Avg sum_mu : 1.7692
+  Avg LCOM5  : 0.2319
+  Avg CBO    : 1.4103
+
+Per Subdirectory:
+  - ./:
+      Avg a     : 0.8
+      Avg m     : 1.65
+      Avg LCOM5 : 0.1379
+      Avg CBO   : 1.7
+  - managers/:
+      Avg a     : 0.75
+      Avg m     : 2.0
+      Avg LCOM5 : 0.2083
+      Avg CBO   : 1.0
+  - utils/:
+      Avg a     : 1.25
+      Avg m     : 1.75
+      Avg LCOM5 : 0.3333
+      Avg CBO   : 0.0
+  - evaluators/:
+      Avg a     : 1.8
+      Avg m     : 1.2
+      Avg LCOM5 : 0.3
+      Avg CBO   : 1.0
+  - runners/:
+      Avg a     : 0.6667
+      Avg m     : 1.0
+      Avg LCOM5 : 0.0
+      Avg CBO   : 0.8333
+  - generators/:
+      Avg a     : 3.2
+      Avg m     : 1.2
+      Avg LCOM5 : 0.5125
+      Avg CBO   : 0.7

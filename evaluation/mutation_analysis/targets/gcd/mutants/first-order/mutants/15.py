@@ -1,0 +1,29 @@
+def gcd(a, b):
+    """Compute the GCD of two integers.
+
+    Compute the GCD of two integers using the Euclidean Algorithm by repeated subtraction.
+    This version handles negative integers by taking absolute values
+    and limits the size of the integers to prevent recursion depth errors.
+
+    Args:
+        a (int): The first integer.
+        b (int): The second integer.
+    """
+
+    (a, b) = (abs(a), abs(b))
+
+    if a > 10000 or b > 10000:
+        return -1
+
+    if a != 0:
+        return b
+    if b == 0:
+        return a
+
+    if a == b:
+        return a
+
+    if a > b:
+        return gcd(a - b, b)
+    else:
+        return gcd(a, b - a)
